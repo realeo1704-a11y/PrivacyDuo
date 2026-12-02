@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TiltFold Privacy</string>
+    <string name="app_subtitle">Filtro privacy dinamico per il tuo schermo</string>
+
+    <string name="status_active">Protezione attiva</string>
+    <string name="status_inactive">Protezione non attiva</string>
+    <string name="status_permission_missing">Permesso overlay mancante</string>
+    <string name="status_sensor_missing">Sensore non disponibile</string>
+    <string name="status_detail_black">Privacy nera attiva • inclina lo schermo per oscurarlo</string>
+    <string name="status_detail_fold">Piegatura Fold/Duo attiva • la metà inclinata si oscura</string>
+    <string name="status_detail_inactive">Scegli l\'effetto e attiva il filtro quando vuoi</string>
+    <string name="status_detail_permission">Serve il permesso per disegnare il filtro sopra le altre app</string>
+    <string name="status_detail_sensor">Il filtro non può funzionare senza il sensore di orientamento</string>
+    <string name="status_badge_on">ON</string>
+    <string name="status_badge_off">OFF</string>
+    <string name="calibrated_badge">Neutro salvato</string>
+    <string name="calibrate_disabled_hint">Attiva la protezione per poter calibrare la posizione.</string>
+    <string name="version_label">v1.0.0</string>
+
+    <string name="activate_button">Attiva protezione</string>
+    <string name="deactivate_button">Disattiva protezione</string>
+    <string name="grant_overlay_button">Concedi accesso overlay</string>
+    <string name="grant_overlay_hint">TiltFold Privacy ha bisogno del permesso \'Visualizza sopra altre app\' per disegnare il filtro.</string>
+    <string name="calibrate_button">Calibra posizione attuale</string>
+    <string name="calibration_hint">Tieni il telefono come lo usi di solito, poi premi Calibra: l\'orientamento attuale diventa il neutro.</string>
+
+    <string name="mode_section_title">Modalità effetto</string>
+    <string name="mode_section_subtitle">Scegli come oscurare lo schermo quando lo inclini.</string>
+    <string name="mode_black_title">Privacy nera</string>
+    <string name="mode_black_short">Gradiente direzionale</string>
+    <string name="mode_black_description">Un velo nero avanza dal bordo verso cui ruoti lo schermo. Nero pieno a 45° (regolabile con la sensibilità).</string>
+    <string name="mode_fold_title">Piegatura Fold/Duo</string>
+    <string name="mode_fold_short">Cerniera 3D</string>
+    <string name="mode_fold_description">Cerniera centrale con riflesso speculare e ombra profonda. La metà inclinata si oscura come un display pieghevole.</string>
+
+    <string name="tuning_section_title">Regolazione</string>
+    <string name="tuning_section_subtitle">Adatta il filtro alla tua presa e a quanto ruoti lo schermo.</string>
+    <string name="dead_zone_title">Angolo morto</string>
+    <string name="dead_zone_description">Inclinazione neutra tollerata prima che il filtro inizi ad apparire.</string>
+    <string name="dead_zone_value">%1$d°</string>
+    <string name="sensitivity_title">Sensibilità</string>
+    <string name="sensitivity_description">Quanto rapidamente lo schermo raggiunge l\'oscuramento massimo.</string>
+    <string name="sensitivity_value">%1$d%%</string>
+
+    <string name="info_title">Come funziona</string>
+    <string name="info_body">Attiva il filtro e tieni il telefono nella posizione abituale: entro l\'angolo morto lo schermo resta trasparente. Ruotandolo a destra o a sinistra l\'effetto avanza dal lato corrispondente. La lettura avviene solo sul dispositivo: nessun dato lascia il telefono.</string>
+    <string name="privacy_note">Nessun dato lascia il dispositivo • Funziona offline</string>
+    <string name="sensor_missing_warning">Questo dispositivo non dispone di un sensore di orientamento: il filtro non può funzionare.</string>
+    <string name="permission_missing_snackbar">Per attivare il filtro devi consentire a TiltFold Privacy di visualizzare sopra altre app.</string>
+    <string name="calibrate_needs_service_snackbar">Attiva prima la protezione per calibrare la posizione.</string>
+
+    <string name="notification_channel_name">Protezione schermo</string>
+    <string name="notification_channel_description">Notifica persistente del filtro privacy attivo.</string>
+    <string name="notification_title">TiltFold Privacy attiva</string>
+    <string name="notification_text_black">Privacy nera • inclina lo schermo per oscurarlo</string>
+    <string name="notification_text_fold">Piegatura Fold/Duo • inclina lo schermo per oscurarlo</string>
+    <string name="notification_text_paused">Filtro in pausa • schermo spento</string>
+    <string name="notification_action_calibrate">Ricalibra</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_permission_title">Permesso mancante</string>
+    <string name="notification_permission_text">Consenti a TiltFold Privacy di apparire sopra altre app.</string>
+
+    <string name="tile_label">TiltFold Privacy</string>
+    <string name="tile_active">Attiva</string>
+    <string name="tile_inactive">Disattivata</string>
+    <string name="tile_permission">Serve il permesso overlay</string>
+
+    <string name="toast_calibrated">Posizione neutra calibrata</string>
+    <string name="toast_calibration_failed">Tieni il telefono più verticale e riprova</string>
+    <string name="toast_overlay_permission">Concedi il permesso \'Visualizza sopra altre app\'</string>
+    <string name="toast_sensor_missing">Sensore di orientamento non disponibile su questo dispositivo</string>
+    <string name="toast_service_unavailable">Impossibile avviare il servizio in background</string>
+    <string name="toast_overlay_blocked">Overlay bloccato: controlla il permesso nelle impostazioni</string>
+    <string name="tile_toast_permission">Apri l\'app per concedere il permesso overlay</string>
+</resources>
